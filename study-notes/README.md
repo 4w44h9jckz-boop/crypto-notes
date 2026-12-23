@@ -4,11 +4,11 @@ Our research notes on the material this fork takes from its parent, [namnc/crypt
 
 - `main` follows the parent. Nothing of ours goes there.
 - `notes/` and `tools/` are the parent's. Read them here, but don't edit them on this branch.
-- `study/` is ours. Keeping to it lets `main` merge in without conflicts.
+- `study-notes/` is ours. Keeping to it lets `main` merge in without conflicts.
 
 ## Adding a note
 
-Write one file per parent note, under the same name: `study/000013-pq-vrf.md` is about `notes/000013-pq-vrf`. Something that spans several notes gets a plain topic name, such as `study/lattice-assumptions.md`. Start from this, and add a row to the index:
+Write one file per parent note, under the same name: `study-notes/000013-pq-vrf.md` is about `notes/000013-pq-vrf`. Something that spans several notes gets a plain topic name, such as `study-notes/lattice-assumptions.md`. Start from this, and add a row to the index:
 
 ```markdown
 # <title>
